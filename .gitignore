@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+backend/users.db
+backend/*.db
+backend/*.db-journal
+backend/*.sqlite
+frontend/dist
+frontend/node_modules
+backend/node_modules
